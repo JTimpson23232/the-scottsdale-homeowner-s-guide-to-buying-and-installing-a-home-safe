@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jtimpson23232.github.io/the-scottsdale-homeowner-s-guide-to-buying-and-installing-a-home-safe/sitemap.xml
